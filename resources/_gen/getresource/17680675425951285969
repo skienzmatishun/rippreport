@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a5688d45a93ef7aa-MIA
+Cf-Ray: a60ae25cee515d37-MIA
 Content-Type: application/json
-Date: Sat, 07 Nov 2026 01:26:48 GMT
+Date: Thu, 26 Nov 2026 18:16:27 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=P%2B7hdGMT%2BwTjXHol4A87eyPa%2FTiLgovyG9L0ZKdsFWf9E2Wedf6Cq6FSwUCRkbJo5iHDEQXmRtZO1%2FZntStvUtf40y2c1eD7xj6nGlbu3Emm8GV7qjxH7rQ6VGxi%2F0Vr45zeFR%2F8%2BqVo7Z2ZnnjyDESxnw%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8x%2Futvjh7LXaybfh3%2FD9v%2Fy7abGPEtfFeZ1sdAS3gOnLa9Sblh1vTvmrKilSVoTgvojFmQXwE%2BBwJMNi9EGJny4JOSNcDR8iSJbsXjHsoWdV26WsN%2BBARzi5Lh1xQrz1U0Ykp%2FeiS9J3XY2h6oGBmLPxUQ%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=5,cfOrigin;dur=0,cfWorker;dur=245
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=0,cfWorker;dur=698
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
-X-Etags-1: 2084f8021374b5a59c41982b0ba03b70
-X-Etags-2: 2084f8021374b5a59c41982b0ba03b70
+X-Etags-1: ea8f96e8f552b8bbaf419cd5ab2a1f98
+X-Etags-2: ea8f96e8f552b8bbaf419cd5ab2a1f98
 
-{"error":"Upstream returned 404","url":"http://baldwincountyal.gov/all-mobile/government/municipalities","title":"Preview unavailable","description":"Could not fetch preview data"}
+{"title":"Page No Longer Exists","description":"","url":"https://baldwincountyal.gov/page-no-longer-exists","charset":"utf-8","originalUrl":"http://baldwincountyal.gov/all-mobile/government/municipalities","wasRedirected":true}

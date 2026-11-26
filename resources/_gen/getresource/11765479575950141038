@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a52ed8b13deb3376-MIA
+Cf-Ray: a60ae27469835d37-MIA
 Content-Type: application/json
-Date: Sat, 31 Oct 2026 01:22:03 GMT
+Date: Thu, 26 Nov 2026 18:16:30 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=cT%2FfRA%2FzPvgzGG172x1Em1PGvCgG4yUGEQu8w9nhK15B0Sml4UKV4xmUM2d5vMyvDC%2FF2JlV0dlZEM8itOctGdZ3DCDSc6sOiIgqbnUgEVvezAQXzLxgpFt1iUba%2BUhZzlgCf9nZskPfjIbJx7ZPM6Fb8Q%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=xYGgwMXwgcz1B4sH%2BuSjvhPrr6Vqrxt3xSZAOKMdVAx0spRmSYN1Oxr6W6PtKrnhixE8%2BcFPSzb9Bwmh0Lsi9WoeXEjB%2Flg1pXEvWgZF4CFulOjR4rbxVJt37i1xD89qJuusWKnkIfZpQ9czLfv7rrH5KA%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=6,cfOrigin;dur=0,cfWorker;dur=168
+Server-Timing: cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=184
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
 X-Etags-1: cfd6459b0e73bcf7d21dafabdb4700ed
 X-Etags-2: cfd6459b0e73bcf7d21dafabdb4700ed
 
-{"title":"Tracking software installed on 7 Fairhope employees' computers - Gulf Coast Media","description":"Software that tracks employee computer usage and key strokes was placed on the computers of at least seven City of Fairhope employees,  at the direction of Mayor Karin Wilson. Those  …","url":"https://gulfcoastmedia.com/the-courier/stories/tracking-software-installed-on-7-fairhope-employees-computers,50355","image":"https://beta.creativecirclecdn.com/gulfcoast/original/1470163322_577e.jpg","charset":"utf-8"}
+{"title":"Tracking software installed on 7 Fairhope employees' computers - Gulf Coast Media","description":"Software that tracks employee computer usage and key strokes was placed on the computers of at least seven City of Fairhope employees, allegedly at the direction of Mayor Karin Wilson. Those  …","url":"https://gulfcoastmedia.com/the-courier/stories/tracking-software-installed-on-7-fairhope-employees-computers,50355","image":"https://beta.creativecirclecdn.com/gulfcoast/original/1470163322_577e.jpg","charset":"utf-8"}
