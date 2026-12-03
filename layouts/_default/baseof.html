@@ -41,10 +41,8 @@
 {{- end }}
 
 
-{{/* Conditional Critical CSS */}}
-{{ if .IsHome }}
-    {{ partial "inline-critical-css.html" }}
-{{ else if and (ne .Kind "page") .Paginator }}
+{{/* Select list-page CSS without invoking pagination on special pages such as 404. */}}
+{{ if in (slice "home" "section" "taxonomy" "term") .Kind }}
     {{ partial "inline-critical-css.html" }}
 {{ else }}
     {{ partial "post-critical-css.html" }}
