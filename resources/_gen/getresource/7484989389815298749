@@ -4,13 +4,13 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a60ae20d2bce5d37-MIA
+Cf-Ray: a64bffab9a9bb9d5-MIA
 Content-Type: application/json
-Date: Thu, 26 Nov 2026 18:16:13 GMT
+Date: Fri, 04 Dec 2026 15:56:01 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qC02x1nbyhvdDBofedHrCMfY%2FQaV653a7FkLjFwEY3NLhSyyZoFkOyieQ8Kux4o6E8tQDum%2Fj%2B4lj2EFValWTSben7IYqmoQqgCSyJ0kVjPD8TjTdQihgTSG3dT%2FnBnoUCcR4ye3TuA5psbDdvzMqLfKeg%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=m0hoHfFMxbr41C%2Fex1dqU1GHZqUm9yjxT94iHlj1p2VL%2FU6swftsh6USaQKpLVIRD9JhpFvX%2BfiVF9LqaH8wx%2FQSoN0TwlDUyaQMp%2BEXcxpCAXiUa7Nkw%2F460O56VHbhGFGcixw50InYiaoK7uuCqSX0aQ%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=4,cfOrigin;dur=0,cfWorker;dur=130
+Server-Timing: cfEdge;dur=21,cfOrigin;dur=0,cfWorker;dur=161
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff

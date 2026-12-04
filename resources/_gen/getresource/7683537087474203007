@@ -1,0 +1,20 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Headers: Content-Type
+Access-Control-Allow-Methods: GET, OPTIONS
+Access-Control-Allow-Origin: *
+Alt-Svc: h3=":443"; ma=86400
+Cache-Control: public, max-age=3600
+Cf-Ray: a64bff2fdffcb9d5-MIA
+Content-Type: application/json
+Date: Fri, 04 Dec 2026 15:55:42 GMT
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=wnxBn2uirxm%2BICuarphRcMF14u4DKGlt5u%2F8Ikukply2bvnQialEyPZeVW2%2BftPbnv87710YGalB9JJbvflmQv1aA55XJ7G9OB4f3kMmzRqgrRshKUJk09tzZ3UmVoEEKj5U3vVqRwziMTnKJAtdu83Aqg%3D%3D"}]}
+Server: cloudflare
+Server-Timing: cfEdge;dur=12,cfOrigin;dur=0,cfWorker;dur=602
+Speculation-Rules: "/cdn-cgi/speculation"
+Strict-Transport-Security: max-age=15552000; preload
+X-Content-Type-Options: nosniff
+X-Etags-1: e68cb39b3da99735a9b6341bc73100ff
+X-Etags-2: e68cb39b3da99735a9b6341bc73100ff
+
+{"title":"New Lead Emerges in the Disappearance of Brittney Wood","description":"Brittney Wood disappeared from Mobile, Alabama on May 30, 2012, and her case remains one of the state’s most widely discussed unsolved missing person ...","url":"https://www.murdercreekmedia.com/post/new-lead-emerges-in-the-disappearance-of-brittney-wood","image":"https://static.wixstatic.com/media/c05dd2_e45b4622839d42a59771e482f6c1120b~mv2.png/v1/fill/w_707,h_708,al_c/c05dd2_e45b4622839d42a59771e482f6c1120b~mv2.png","charset":"utf-8","originalUrl":"https://www.murdercreekmedia.com/post/new-lead-emerges-in-the-disappearance-of-brittney-wood","wasRedirected":false}

@@ -1,0 +1,20 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Headers: Content-Type
+Access-Control-Allow-Methods: GET, OPTIONS
+Access-Control-Allow-Origin: *
+Alt-Svc: h3=":443"; ma=86400
+Cache-Control: public, max-age=3600
+Cf-Ray: a64bff29fe52b9d5-MIA
+Content-Type: application/json
+Date: Fri, 04 Dec 2026 15:55:41 GMT
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=8x%2BJjfRR%2FUzn8E8q0UiUOgc8hOsb4e2d%2Bv5Q3WnFPk8%2FaA%2Bhc%2BeN6yaWUUAsVGbGwzWseTqFITWaMy92ft7qLXRXKg34eeWZ2t%2FABpxhP919W%2BiKHFl2Yp95JpEhcpK6f5ehv0I6yDQSAbNY3DUympXWMQ%3D%3D"}]}
+Server: cloudflare
+Server-Timing: cfEdge;dur=14,cfOrigin;dur=0,cfWorker;dur=500
+Speculation-Rules: "/cdn-cgi/speculation"
+Strict-Transport-Security: max-age=15552000; preload
+X-Content-Type-Options: nosniff
+X-Etags-1: 04c962ad98cbac31676d3d7c247c4bd0
+X-Etags-2: 04c962ad98cbac31676d3d7c247c4bd0
+
+{"title":"Four Dead in Wrong-Way I-10 Chase Crash Near Loxley","description":"Four people died in a fiery wrong-way crash on I-10 in Baldwin County after a police chase that began near Loxley and ended near the Baldwin Beach Exp...","url":"https://southalnews.com/four-dead-in-wrong-way-i-10-chase-crash-near-loxley-baldwin-county/","image":"https://southalnews.com/wp-content/uploads/2019/04/four-dead-in-wrong-way-i-10-chase-crash-near-loxley-baldwin-county-featured.webp","charset":"utf-8","originalUrl":"https://southalnews.com/four-dead-in-wrong-way-i-10-chase-crash-near-loxley-baldwin-county/","wasRedirected":false}

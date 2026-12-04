@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a60ae292bc525d37-MIA
+Cf-Ray: a64c01649a0cb9d5-MIA
 Content-Type: application/json
-Date: Thu, 26 Nov 2026 18:16:35 GMT
+Date: Fri, 04 Dec 2026 15:57:12 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uqoGmwHeGEcfoguwi11c4gtMpIRlGvJl%2B0GHbwqQbb00C1djx214QmpTVed8yRUF9QRkja2W0mgeCVI203n4OoEBRKnmaYMDsO3o%2B%2BYSu3uK2QJ8HsUzHXBaJM0dV2etKLlMjsGO0wMrzg%2BDje%2BBWFoDyA%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=ncgE6UrN3GPHv6OpA%2B7mRwqXOKSAabR2HqW1Pf4xdMabGg4J5VKx3%2Fsfna8C5pBd%2FfhCR61x0FRrYwP7bS5oOe8r6t7WO4ol3wzBGuRDwk7U0IB6ZYYNHK1Xd1z%2FMcrbMm8MSN7SICGe%2BI8apr0CKV1mjA%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=5,cfOrigin;dur=0,cfWorker;dur=318
+Server-Timing: cfEdge;dur=9,cfOrigin;dur=0,cfWorker;dur=701
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
-X-Etags-1: b6061567ed8dd24dae36fdcd92fb01ef
-X-Etags-2: b6061567ed8dd24dae36fdcd92fb01ef
+X-Etags-1: 746cea3bfe915eff96f5cceca73e8d2e
+X-Etags-2: 746cea3bfe915eff96f5cceca73e8d2e
 
-{"error":"Upstream returned 429","url":"https://www.lagniappemobile.com/news/local/orange-beach-mayor-s-tour-seeks-infrastructure-help/article_3cddaad0-9ea4-569a-882c-8987b8cef79a.html","title":"Preview unavailable","description":"Could not fetch preview data"}
+{"title":"Orange Beach mayor’s tour seeks infrastructure help","description":"Orange Beach Mayor Tony Kennon is planning to visit the major cities in Alabama in the coming weeks to promote how much the beach tourist economy cont...","url":"https://www.lagniappemobile.com/news/local/orange-beach-mayor-s-tour-seeks-infrastructure-help/article_3cddaad0-9ea4-569a-882c-8987b8cef79a.html","image":"https://bloximages.chicago2.vip.townnews.com/lagniappemobile.com/content/tncms/assets/v3/editorial/3/0c/30c464a3-458a-5082-b552-315cb507d8e2/630eda10f12e4.image.jpg?crop=615%2C323%2C0%2C20","charset":"utf-8","originalUrl":"https://www.lagniappemobile.com/news/local/orange-beach-mayor-s-tour-seeks-infrastructure-help/article_3cddaad0-9ea4-569a-882c-8987b8cef79a.html","wasRedirected":false}

@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a60ae269ec445d37-MIA
+Cf-Ray: a64c005cffbeb9d5-MIA
 Content-Type: application/json
-Date: Thu, 26 Nov 2026 18:16:29 GMT
+Date: Fri, 04 Dec 2026 15:56:30 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1%2BMFmSUCqUNUDvYF6wPU6sKNLMvdnFHw1L3paGtifAd%2FFc0qzqQAQazQMLcGreKS3joY1SL3QcAGzX2jr6%2FPrTfkutXuGvRHmEKFjaWt2zOxmzTbINZ4T0HvTfTWiOvZL3T%2F6NVypL2VMQ6e8aD8aOuaIg%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=c4diaab%2FjB%2FjTjNJs6MpNzzIfIZp5laDaDq1dURbdyMmdZW7zmkt%2FY4In5iCmdim%2BU%2BydA3vlRe%2BfPaZCaoA9GEtp3chYzYtkWmoX0lj1l1ypdfcfGPWNK1dwkJUtVMMZOFx4ZzbuuRP9raxR8KY3UVaHg%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=8,cfOrigin;dur=0,cfWorker;dur=623
+Server-Timing: cfEdge;dur=9,cfOrigin;dur=0,cfWorker;dur=760
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
-X-Etags-1: 8fc1331122a4c8c1a1efbbf3e53b9cb1
-X-Etags-2: 8fc1331122a4c8c1a1efbbf3e53b9cb1
+X-Etags-1: cc50396a7897f136989e26d5ed10ac1b
+X-Etags-2: cc50396a7897f136989e26d5ed10ac1b
 
-{"title":"The Fairhope Times ","description":"Community news and events in Fairhope and Baldwin County, Alabama.","url":"https://thefairhopetimes.blogspot.com/","image":"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjzC8p97nJq0r_cSaKInNwq4WhnnCMpKsGGWKq6nPH3tidbukF-ntKnM8z45bOIjAF1gm-P4HtITAU2Vy6k9B2TpHN08IdPo0NJa5FKyRHc11ToXs9FtpYcoLPEc2nCcWcZrozslMUCShoyZkLhiSEpVyTP6Fik1Q7_nOmRitU6gh4xPereV1xNGF2CmQE/w1200-h630-p-k-no-nu/DSCF2085.JPG","charset":"utf-8","originalUrl":"https://thefairhopetimes.blogspot.com/","wasRedirected":false}
+{"title":"The Fairhope Times ","description":"Community news and events in Fairhope and Baldwin County, Alabama.","url":"https://thefairhopetimes.blogspot.com/","image":"https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjlNeLJKvkCCiwBJVShtebxKKBM8ezKq1f6nNUvhYuHUCdLz3ehphH2bPFdMUOP-YhdjFhlbbtnqMnUeZrQqRSlAmEiXP84stUmMPnwiFV2XxGcgUpJ6lQxa_oiZ3S2Q3nR6HpJ-b_jv0C22eKpaXoU-upntgvMCdwxgh9EuTWEHS9pTjzo7A2yOh7k5MQ/w1200-h630-p-k-no-nu/IMG_6376_still.jpeg","charset":"utf-8","originalUrl":"https://thefairhopetimes.blogspot.com/","wasRedirected":false}

@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a60ae28d6de35d37-MIA
+Cf-Ray: a64c007979f9b9d5-MIA
 Content-Type: application/json
-Date: Thu, 26 Nov 2026 18:16:35 GMT
+Date: Fri, 04 Dec 2026 15:56:39 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=OWefseA19%2Fg1tbW44YBeG1vnziMo1AvtpRJh3v4ewBhjQMUtHZBAd9NVxWBwSMCCy3X1h5QbZbjUYVy8vr0RdLegS0PAmUqzm9PP6%2BwisSPaYD%2B3muJfKORPkaBcpDIynRLbGJU8Rdo%2FV9qIaXuPYTuHng%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9Ch%2BBkr0jklEN%2Fgy0xGWTlH7PuN7aLni53XWY1RTM6qBmbkT0ppPSgnzxAziq%2B9TS1SsKHv7yaywqIdNDtNtDOgyEMD%2F9DttbL%2BNbNZuqF8QLtPtzp4XYu63WcI2%2FySfZMIcpXfnbYoE%2BZmc6wRlx0vZ6g%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=10,cfOrigin;dur=0,cfWorker;dur=1336
+Server-Timing: cfEdge;dur=8,cfOrigin;dur=0,cfWorker;dur=5483
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
-X-Etags-1: c065c441c099ef5a568a0e56f1e5c410
-X-Etags-2: c065c441c099ef5a568a0e56f1e5c410
+X-Etags-1: ecbd0bd480ba10683508df459783da7d
+X-Etags-2: ecbd0bd480ba10683508df459783da7d
 
-{"title":"Races in Alabama's July 17 primary run-off elections","description":"Alabamians headed to the polls on June 5 to fill out their choices in the state's primaries. But some of those races aren't a done deal. They'll need ...","url":"https://web.archive.org/web/20180616182519/http://www.wsfa.com/story/38397411/races-in-alabamas-july-17-primary-run-off-elections","image":"https://web.archive.org/web/20180616182519im_/http://wsfa.images.worldnow.com/images/16956923_G.jpg?lastEditedDate=20180611175859","charset":"utf-8","originalUrl":"https://web.archive.org/web/20180616182519/http://www.wsfa.com/story/38397411/races-in-alabamas-july-17-primary-run-off-elections","wasRedirected":false}
+{"error":"Upstream returned 503","url":"https://web.archive.org/web/20180616182519/http://www.wsfa.com/story/38397411/races-in-alabamas-july-17-primary-run-off-elections","title":"Preview unavailable","description":"Could not fetch preview data"}

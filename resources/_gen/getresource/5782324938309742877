@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a60ae1b65f325d37-MIA
+Cf-Ray: a64bff350943b9d5-MIA
 Content-Type: application/json
-Date: Thu, 26 Nov 2026 18:16:00 GMT
+Date: Fri, 04 Dec 2026 15:55:42 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=i90M7MJjaplrQ0rqI6sPuR%2FmLgi8lNGPChTGmW5qmxO6nQHI6OspXMhnz%2BcnFUpxUnLMJyckXydru0nUXbNLVdFiwOiLr4GDjuU%2BytPb22%2BrU27u4e4iXoQ9mdqbI%2BribNdFUjU%2BOqtq4QkYNNWGMrJWog%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Yqar%2BvXn7gYAgMe%2F47JUi7ZszP9qqcQlf471jBQKCJv2G%2FSZ9Ukzs1VAafXkpxw%2F4V0cj18r%2BRJHkZ4jAv%2FZ%2Bs%2BxHpvC6MZNVoJbQjjzW9LSMl4VvPqI52ZflDgo%2FNCFZvB4Xgj7e04BJrwPiBYa1HZDZQ%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=1170
+Server-Timing: cfEdge;dur=6,cfOrigin;dur=0,cfWorker;dur=337
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
-X-Etags-1: d1d6d67a896c13cb3bf066414a3d8ad4
-X-Etags-2: d1d6d67a896c13cb3bf066414a3d8ad4
+X-Etags-1: 630611e483b032e889cf61c3ccadc917
+X-Etags-2: 630611e483b032e889cf61c3ccadc917
 
-{"title":"Lawsuit contests perpetual appointment to Baldwin County court","description":"District courts in the state of Alabama are courts of limited jurisdiction, attorney Austin Burdick explained, typically presiding over misdemeanor cr...","url":"https://www.lagniappemobile.com/news/lawsuit-contests-perpetual-appointment-to-baldwin-county-court/article_21214597-72b0-51d4-95df-430f5ab82360.html","image":"https://bloximages.chicago2.vip.townnews.com/lagniappemobile.com/content/tncms/assets/v3/editorial/0/2b/02b78aae-19cf-54d7-ae40-2ff2ba31c07d/631a2e8f15858.image.jpg?crop=1300%2C683%2C0%2C146&resize=1200%2C630&order=crop%2Cresize","charset":"utf-8","originalUrl":"https://www.lagniappemobile.com/news/lawsuit-contests-perpetual-appointment-to-baldwin-county-court/article_21214597-72b0-51d4-95df-430f5ab82360.html","wasRedirected":false}
+{"error":"Upstream returned 429","url":"https://www.lagniappemobile.com/news/lawsuit-contests-perpetual-appointment-to-baldwin-county-court/article_21214597-72b0-51d4-95df-430f5ab82360.html","title":"Preview unavailable","description":"Could not fetch preview data"}

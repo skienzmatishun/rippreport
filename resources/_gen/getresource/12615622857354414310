@@ -1,0 +1,20 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Headers: Content-Type
+Access-Control-Allow-Methods: GET, OPTIONS
+Access-Control-Allow-Origin: *
+Alt-Svc: h3=":443"; ma=86400
+Cache-Control: public, max-age=3600
+Cf-Ray: a64bff118fedb9d5-MIA
+Content-Type: application/json
+Date: Fri, 04 Dec 2026 15:55:39 GMT
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=fTZzJtgy129UhR%2BOOl59CVpstVgr4GQoP64%2Fr4XGxWKglYrrDH1MTNjV4Y8jp59O4I6Y7Ob0qeY7JWTR4mXv%2Bffwo9b4fvriX5CladcNp%2BhYe3QGyrMEXfgP36gCVvT8qX0zerhK3P37cx10yL16wN%2F2SA%3D%3D"}]}
+Server: cloudflare
+Server-Timing: cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=3265
+Speculation-Rules: "/cdn-cgi/speculation"
+Strict-Transport-Security: max-age=15552000; preload
+X-Content-Type-Options: nosniff
+X-Etags-1: 30193baeea8ff4bbfc585013d64ebbbe
+X-Etags-2: 30193baeea8ff4bbfc585013d64ebbbe
+
+{"error":"Upstream returned 403","url":"https://www.wkrg.com/Baldwin-county/vigil-sunday-for-man-killed-by-bcso-in-standoff/","title":"Preview unavailable","description":"Could not fetch preview data"}

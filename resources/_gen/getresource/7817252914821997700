@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a60ae211ec1a5d37-MIA
+Cf-Ray: a64bffb37da8b9d5-MIA
 Content-Type: application/json
-Date: Thu, 26 Nov 2026 18:16:14 GMT
+Date: Fri, 04 Dec 2026 15:56:03 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=25RIjZQ9WF4%2FlpY3omLsF0oII%2Fpo0iFoD6eXaZcDtWDTI7Er%2FOYxAXeExs7gi%2Fv2By4sE1WUKscL%2Bs2I7eFg5ItqE9Yt1%2FEy7fl1e6F6jqH4p%2BtkkWe6nMEggy%2Fqdk96ZjfwQtzTwZPCG7VpHlLnL%2BvbUQ%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=mzTVfohXFv%2BMpq7qWXhfcg34ABbQ328TnQR1Iu1p9q0zR%2FrqbX1ETC%2BrxPKQLxjaytgH9X6IDY9NWU4nIGPXbgDxVb2BiEjLf%2Bc51y3n4Hqn3XQUbx419uaf327UK24APtGO9C8GING4wfkci3vhzZU34w%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=5,cfOrigin;dur=0,cfWorker;dur=509
+Server-Timing: cfEdge;dur=8,cfOrigin;dur=0,cfWorker;dur=1062
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
-X-Etags-1: b37d7b1d9a08632254b089a6e0114bcf
-X-Etags-2: b37d7b1d9a08632254b089a6e0114bcf
+X-Etags-1: 1a5c246576546dac56dae713ddccccea
+X-Etags-2: 1a5c246576546dac56dae713ddccccea
 
-{"error":"Upstream returned 429","url":"https://www.youtube.com/watch?t=3602","title":"Preview unavailable","description":"Could not fetch preview data"}
+{"title":"YouTube is not currently available on this device.","description":"To learn more, please visit the YouTube Help Center: https://www.youtube.com/help","url":"https://www.youtube.com/watch?v=9xp1XWmJ_Wo","image":"https://i.ytimg.com/vi/9xp1XWmJ_Wo/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGGUgZShlMA8=&rs=AOn4CLAs9YunhmCZvNCUXY_lxSowLVfvVA","charset":"utf-8","originalUrl":"https://www.youtube.com/watch?t=3602","wasRedirected":false}

@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a60ae221795c5d37-MIA
+Cf-Ray: a64bffc75d73b9d5-MIA
 Content-Type: application/json
-Date: Thu, 26 Nov 2026 18:16:17 GMT
+Date: Fri, 04 Dec 2026 15:56:05 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lLXir1T0iNGiao1Uo2L70CjwT3j%2F0ZOGsNNHgD4jgMv43%2BfAR044WtfS3aUWyeFH9M%2B1CNoZAGlLQkBWVI5dCbZukWIQCGDKkDy5BbDXEcSNHN8BvrQY8hi7Ulkv6Be3%2BX8BCLAwGVkoYhCnRiGqaDvllA%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=U8V9R46IWPwPVMZp1ee5TWLQdh2UcXMpVFTLABijkypoR2CjMGrDd%2BSTCY7uxyxkfJiJdGF1MF01Baus41T%2Bq24BhsJyFkXvOmHALMUeKNlYkyWfO2V7j5916%2B3kM4ibAmYswya817zFz6JUs6T6jaWgjg%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=7,cfOrigin;dur=0,cfWorker;dur=593
+Server-Timing: cfEdge;dur=13,cfOrigin;dur=0,cfWorker;dur=285
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
-X-Etags-1: faf132527f112b17bbf8396fc01ca6f5
-X-Etags-2: faf132527f112b17bbf8396fc01ca6f5
+X-Etags-1: 6848f4a42370b5f40a826d91c5d5ae8c
+X-Etags-2: 6848f4a42370b5f40a826d91c5d5ae8c
 
-{"title":"Justices blast Mobile attorney, spotlight AI rule gap","description":"Appeal briefs by a Mobile County lawyer containing fake and hallucinated citations have sparked calls for overhauling rules around AI abuse in the cou...","url":"https://www.lagniappemobile.com/news/alabama/justices-blast-local-attorney-spotlight-ai-rule-gap/article_18256630-f1d7-46ca-aeb3-6e4d72c352c8.html","image":"https://bloximages.chicago2.vip.townnews.com/lagniappemobile.com/content/tncms/assets/v3/editorial/5/fa/5fa68951-0cf1-4952-9a6b-ddca7f607a2a/69f111e16b074.image.png?crop=1610%2C845%2C0%2C221&resize=1200%2C630&order=crop%2Cresize","charset":"utf-8","originalUrl":"https://www.lagniappemobile.com/news/alabama/justices-blast-local-attorney-spotlight-ai-rule-gap/article_18256630-f1d7-46ca-aeb3-6e4d72c352c8.html","wasRedirected":false}
+{"error":"Upstream returned 429","url":"https://www.lagniappemobile.com/news/alabama/justices-blast-local-attorney-spotlight-ai-rule-gap/article_18256630-f1d7-46ca-aeb3-6e4d72c352c8.html","title":"Preview unavailable","description":"Could not fetch preview data"}
