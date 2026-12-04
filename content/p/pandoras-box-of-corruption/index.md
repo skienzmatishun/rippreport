@@ -41,7 +41,7 @@ None other than the current DA Wilters was the Judge, Sheriff Anthony Lowery was
 
 >“Both Whetstone, who requested the second autopsy, as well as then-Circuit Judge Bob Wilters, who presided over the trial and signed the order for the autopsy, were by necessity aware it had taken place but did not convey that information to Lawrence’s defense. Wilters is currently the Baldwin County district attorney.”
 
-{{< socialpreview url=https://www.lagniappemobile.com/news/advocates-discover-autopsy-never-included-in-baldwin-man-s-murder-trial/article_81ab84a >}}
+{{< socialpreview url=https://www.lagniappemobile.com/news/advocates-discover-autopsy-never-included-in-baldwin-man-s-murder-trial/article_81ab84a6-6232-11ee-b70f-23cd5b5a2abc.html >}}
 
 Recently the DA’s office wrote a statement of facts related to the case. It had numerous errors and portrayed Mr Lawrence as a participant in the crime. Problem is that they had the wrong date and facts. It is suspected they used AI and did not fact check their claims. The worst part of this wrongful conviction is they knew Lawrence was innocent. No DNA, no blood, no crime scene, no phone records, no witnesses, no weapon, no ballistics, not one damn bit of evidence just DA Whetstone’s fictional theory. Five people testified as to Lawrence’s whereabouts the night of the murder.
 
