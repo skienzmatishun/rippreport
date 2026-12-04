@@ -110,7 +110,7 @@ Jonathan Victor shot 4 times with an automatic rifle from 7 yards. He was unarme
 
 [Jonathan Victor](https://www.bing.com/search?q=jonathan%20victor%20I%2010%20shot%20by%20BCSO&qs=n&form=QBRE&sp=-1&lq=0&pq=jonathan%20victor%20i%2010%20shot%20by%20bcso&sc=8-33&sk=&cvid=37B76C3DCFE04E53A4E17D7C7115BFA3)
 
-{{ socialpreview url=https://www.lagniappemobile.com/news/new-evidence-emerges-in-deadly-bcso-shooting-of-unarmed-man/article_d84b62b0-b609-5921-ba9b-0ac3cae1b844.html }}
+{{< socialpreview url=https://www.lagniappemobile.com/news/new-evidence-emerges-in-deadly-bcso-shooting-of-unarmed-man/article_d84b62b0-b609-5921-ba9b-0ac3cae1b844.html >}}
 
 [BCSO chased a car down I 10 the wrong way at over 100 mph, 3 burned to death and 2 others died as a result of the accident. Sheriff Hoss Mack was quoted as saying “ that’s what happens when you run from the police”](https://www.bing.com/search?q=I%2010%20wrongway%20chase%20results%20in%20multiple%20deaths%20alabama&qs=n&form=QBRE&sp=-1&ghc=1&lq=0&pq=i%2010%20wrongway%20chase%20results%20in%20multiple%20deaths%20alaba&sc=10-52&sk=&cvid=2902F7DCC0AA4174B9B3BAA2E7176132)
 
