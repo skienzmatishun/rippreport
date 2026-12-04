@@ -81,7 +81,25 @@ The BCSO has complete immunity, no accountability and no transparency. They have
 
 Mr. Robert Yates
 
-{{< socialpreview url=https://www.wkrg.com/Baldwin-county/vigil-sunday-for-man-killed-by-bcso-in-standoff/ >}}
+<div class="social-preview">
+    <a href="https://www.wkrg.com/baldwin-county/vigil-sunday-for-man-killed-by-bcso-in-standoff/" rel="noopener noreferrer" target="_blank">
+        <img
+            loading="lazy"
+            src="https://www.wkrg.com/wp-content/uploads/sites/49/2019/03/IMG_6051_1520366060294_36053989_ver1.0.jpg?w=1752&h=986&crop=1"
+            alt="WKRG"
+            width="306"
+            height="161"
+            style="object-fit: cover; background-color: #eee;"
+        >
+        <h2>
+            Vigil Sunday for man killed by BCSO in standoff
+            <br>
+            <span class="source-url">www.wkrg.com</span>
+        </h2>
+        <p>Family and friends gather later today to pay tribute to a man killed in a standoff with deputies nearly one year ago.</p>
+        <span class="read_more">Read More</span>
+    </a>
+</div>
 
 [O. J. French](https://www.bing.com/search?q=o+j+french+bay+minette&FORM=AWRE)
 
