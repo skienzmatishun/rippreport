@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a64c01403cb1b9d5-MIA
+Cf-Ray: a69f18c84b7969bd-DFW
 Content-Type: application/json
-Date: Fri, 04 Dec 2026 15:57:06 GMT
+Date: Mon, 14 Dec 2026 17:58:28 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=nQnqCPB8fCxgatPLBvi%2Fkb7AnLXA%2BknTyFB%2B%2BcdtDKISzR2OqXMOJ5nkiumsFtOwWFVS3aVWvnN%2B1XRIa0Mt0e6NJEbI7iB%2BUUzZq%2B1WW8J3IBz%2FWVT9wgLEU0rI33B6W8FTcGck%2BdC0HKaVfCr8YbMakg%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=mg6kACoZtg8%2BrVf8fEgFEt8%2BExBqBe2IPLkELsHB6XNnXCGo3WT%2Bykbx9BRi2gkM9rZJk%2BMdhPO7vnGJ2Si4HX3lHFn5A7r1KEuZRpi49hg5QHIVX8R7CQTIg8%2FK%2BLnQ%2BPOcGU2Qx77qHbBsJK2Q4wyNXQ%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=11,cfOrigin;dur=0,cfWorker;dur=310
+Server-Timing: cfEdge;dur=3,cfOrigin;dur=0,cfWorker;dur=407
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
-X-Etags-1: 61e78308306632b7ec9f0fcbd8001dc4
-X-Etags-2: 61e78308306632b7ec9f0fcbd8001dc4
+X-Etags-1: c7b1585d05b5cb2cf22a33dcb75a8a6b
+X-Etags-2: c7b1585d05b5cb2cf22a33dcb75a8a6b
 
-{"error":"Upstream returned 429","url":"https://www.lagniappemobile.com/news/chris-elliott-explains-negotiations-behind-contentious-local-bill/article_b8b07dbc-a608-51cc-9735-005905684233.html","title":"Preview unavailable","description":"Could not fetch preview data"}
+{"title":"Chris Elliott explains negotiations behind contentious local bill","description":"State Sen. Chris Elliott this week defended a bill he co-sponsored that, along with reallocating funding traditionally awarded to the Baldwin County l...","url":"https://www.lagniappemobile.com/news/chris-elliott-explains-negotiations-behind-contentious-local-bill/article_b8b07dbc-a608-51cc-9735-005905684233.html","image":"https://bloximages.chicago2.vip.townnews.com/lagniappemobile.com/content/tncms/assets/v3/editorial/4/f8/4f86ebaf-bebe-5dfa-b572-389b1a47c9ee/631a1ad4380a3.image.jpg?crop=1100%2C578%2C0%2C31","charset":"utf-8","originalUrl":"https://www.lagniappemobile.com/news/chris-elliott-explains-negotiations-behind-contentious-local-bill/article_b8b07dbc-a608-51cc-9735-005905684233.html","wasRedirected":false}
