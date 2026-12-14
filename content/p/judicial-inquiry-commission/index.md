@@ -145,10 +145,12 @@ The Commission also responded to a total of 205 requests for advice during 2025.
 
 From its inception 1973 until fiscal year 2025; the Commission filed 64 complaints in the Court of the Judiciary.
 
-JIC Opinions are available on the Commission's website (Advisory Opinions - Alabama Judicial Inquiry Commission (https://jic.alabama.gov/advisory-opinions/))
-- Canons of Judicial Ethics (https://judicial.alabama.gov/library/RulesCanons)
-- Rules of Procedure of Judicial Inquiry Commission (https://judicial.alabama.gov/library/RulesJIC)
-- Court of the Judiciary (https://judicial.alabama.gov/appellate/judiciary)
+JIC Opinions are available on the Commission's website
+
+- [Advisory Opinions - Alabama Judicial Inquiry Commission](https://jic.alabama.gov/advisory-opinions/))
+- [Canons of Judicial Ethics](https://judicial.alabama.gov/library/RulesCanons)
+- [Rules of Procedure of Judicial Inquiry Commission](https://judicial.alabama.gov/library/RulesJIC)
+- [Court of the Judiciary](https://judicial.alabama.gov/appellate/judiciary)
 
 
 ### Contact ###
