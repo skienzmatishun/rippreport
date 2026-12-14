@@ -11,7 +11,7 @@ summary: The Judicial Inquiry Commission acted on cases for 69 judges; HOWEVER, 
 
 Submitted by Beverly Barber.
 
-The Judicial Inquiry Commission acted on cases for 69 judges; HOWEVER, THIS WAS OVER 53 YEARS. (from 1973 to 2025)   In the past year over 200 new cases filed and they have talked to two judges and passed others to another year.  I presented this official page with the information ; plus the  summary of the judge's misdeeds in my own case filed with the JIC.  The written response was finding no ethical violations.  I asked that each person share the reel  widely.  I may put up a billboard  I am thinking about it    See the attachment that I included in the reel.
+The Judicial Inquiry Commission acted on cases for 69 judges; HOWEVER, THIS WAS OVER 53 YEARS. (from 1973 to 2025)   In the past year over 200 new cases filed and they have talked to two judges and passed others to another year.  I presented this official page with the information ; plus the  summary of the judge's misdeeds in my own case filed with the JIC.  The written response was finding no ethical violations.  I asked that each person share the reel  widely.  I may put up a billboard  I am thinking about it.
 
 ## Alabama Appellate Courts
 
@@ -22,66 +22,98 @@ Fort Payne
 ***First Vice Chairman***
 
 **Hon. Terry A. Moore**
+
 Presiding Judge, Court of Civil Appeals
+
 Montgomery
+
 ***Second Vice Chairman***
 
 **Hon. Adrian Johnson**
+
 Circuit Judge
+
 Hayneville
 
 ### Members
 
 **Mr. Ralph Malone**
+
 Citizen Member
+
 Huntsville
 
 **Mr. William "Bo" Matthews**
+
 Citizen Member
+
 Huntsville
 
 **Dr. Nichole Thompson**
+
 Citizen Member
+
 Hayneville
 
 **Mr. Halron W. Turner**
+
 Attorney
+
 Chatom
+
 ***Vacant***
+
 Attorney Member
+
 ***Vacant***
+
 Judge Member
 
 ### Staff
 **Elizabeth Bern**
+
 Executive Director
+
 Montgomery
 
 **Chandra Brown**
+
 Assistant Executive Director
+
 Montgomery
 
 **John Selden**
+
 Legal Counsel
+
 Montgomery
 
 **Jacob Jackson**
+
 Legal Counsel
+
 Montgomery
 
 **Valicia Talley**
+
 Executive Administrator
+
 Montgomery
 
 **Jenny Garrett**
+
 (Retired, Part-Time)
+
 Montgomery
 
 **Rosa H. Davis**
+
 (Retired, Part-Time)
+
 Montgomery
 
 ## Judicial Inquiry Commission
+
 The Alabama Supreme Court formulated, established, and, on December 15, 1975, adopted the Alabama Canons of Judicial Ethics "as a code for judges and a declaration of that which the people of the State of Alabama have a right to expect of them." Preamble, Alabama Canons of Judicial Ethics.
 
 Alabama, like each of the 49 other states and the District of Columbia, has a judicial-conduct system that is the primary means by which ethical standards for and other conduct of judges are regulated. These judicial-conduct systems were instituted to ensure the integrity, independence, and impartiality of judges and the judicial system by
