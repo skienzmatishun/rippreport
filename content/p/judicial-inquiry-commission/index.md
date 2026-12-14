@@ -162,8 +162,6 @@ P.0. Box 303400
 Montgomery, AL 36130-3400
 
 Phone <a href="tel:3342424089">(334) 242-4089</a> 
-<a href="tel:3342424089">(tel:(334)%20242-4089)</a>
-
 Fax (334) 353-4043
 
 <a href="mailto:jic@jic.alabama.gov">jic@jic.alabama.gov</a>
