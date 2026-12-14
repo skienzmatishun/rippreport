@@ -122,11 +122,14 @@ Alabama, like each of the 49 other states and the District of Columbia, has a ju
 - providing an accessible forum for citizens' complaints against judges;
 - creating a greater public awareness of what constitutes proper and improper judicial conduct; and
 - protecting judges from false, unfounded, and inaccurate accusations.
+
 Alabama's judicial-conduct system was established, in 1973, by the overwhelming support of the citizens of Alabama when, by a nearly two-to-one vote, Alabama adopted Amendment No. 328 to the Alabama Constitution (now §§ 139-162, Ala. Const. 1901 (Off. Recomp.)). Alabama's two-tier judicial-conduct system consists of the Judicial Inquiry Commission and the Court of the Judiciary. §§ 156 & 157, Ala. Const. 1901 (Off. Recomp.). The Judicial Inquiry Commission is convened permanently as an independent agency within the judicial branch of government with authority to
+
 - initiate or receive complaints filed by any aggrieved person concerning any alleged violation by a judge of the Alabama Canons of Judicial Ethics, misconduct in judicial office, failure to perform judicial duties, or inability to perform judicial duties because of a physical or mental disability;
 - conduct confidential investigations of allegations asserted in complaints filed with it;
 - file charges in the Court of the Judiciary upon the finding by a majority of the Judicial Inquiry Commission that a reasonable basis exists to charge an Alabama judge with a violation of the Canons of Judicial Ethics, misconduct in office, failure to perform judicial duties, or inability to perform judicial duties because of a physical or mental disability; and
 - prosecute charges the Commission files in the Court of the Judiciary (which, by rule of the Court of the Judiciary, the Commission is required to prove by clear and convincing evidence) and defend any appeal to the Alabama Supreme Court from the decision of the Court of Judiciary.
+
 The Commission does not adjudicate complaints. The Commission does not hold formal hearings, and it cannot impose discipline on judges. When it proceeds with a preliminary investigation, it acts not as a prosecutor to prove a case, but as an impartial investigator, sensitive to the rights of the judge, the complainant, and the public. Every investigation affords the judge opportunities to respond to the allegations and to present argument and evidence, as the judge deems appropriate.
 
 The Commission does not act as an appellate court. It cannot reverse, vacate, or otherwise modify any judicial decision. It does not review allegations of legal error or of abuse of judicial discretion, absent evidence of intentionally or consistently ignoring the law, evidence of abuse of judicial power, or other evidence of bad faith.
