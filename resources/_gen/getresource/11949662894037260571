@@ -1,0 +1,20 @@
+HTTP/2.0 200 OK
+Access-Control-Allow-Headers: Content-Type
+Access-Control-Allow-Methods: GET, OPTIONS
+Access-Control-Allow-Origin: *
+Alt-Svc: h3=":443"; ma=86400
+Cache-Control: public, max-age=3600
+Cf-Ray: a6d84b8f0b66a694-ATL
+Content-Type: application/json
+Date: Mon, 21 Dec 2026 16:34:36 GMT
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3Az%2BjCpetXvb7DEi54OH6fKK4k4nmBTTOmwWD0quHLr2MmKE0cl%2B3kFzgNbI%2F7VkdTUwRLOFa8QiDiqIqjB%2F%2F2WYIHyZ4StifozdUJ0CHwKBaPKxnV%2F04M%2BGw%2FglfGM%2BkGow09%2FyxRzRq1WSisPytJjJldYw%3D%3D"}]}
+Server: cloudflare
+Server-Timing: cfEdge;dur=32,cfOrigin;dur=0,cfWorker;dur=599
+Speculation-Rules: "/cdn-cgi/speculation"
+Strict-Transport-Security: max-age=15552000; preload
+X-Content-Type-Options: nosniff
+X-Etags-1: 8858d38a851a5da6045c9987a4e21c77
+X-Etags-2: 8858d38a851a5da6045c9987a4e21c77
+
+{"title":"ALABAMA AND MISSISSIPPI BATTLE FOR FIRST PLACE - FOR MOST CORRUPT ETHICS COMMISSION-LAWYERS-POLITICIANS","description":"Mississippi and Alabama are battling one another as to who is the most corrupt and which one has the sorriest Ethics Commission. It is looking like a ...","url":"https://rippreport.com/p/alabama-mississippi/","image":"https://rippreport.com/img/alabama-mississippi.png","charset":"utf-8","originalUrl":"https://rippreport.com/p/alabama-mississippi/","wasRedirected":false}
