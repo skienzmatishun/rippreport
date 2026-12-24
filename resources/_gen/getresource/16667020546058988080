@@ -4,17 +4,17 @@ Access-Control-Allow-Methods: GET, OPTIONS
 Access-Control-Allow-Origin: *
 Alt-Svc: h3=":443"; ma=86400
 Cache-Control: public, max-age=3600
-Cf-Ray: a69f19263b8e69bd-DFW
+Cf-Ray: a6f32ff3493134cf-MIA
 Content-Type: application/json
-Date: Mon, 14 Dec 2026 17:58:43 GMT
+Date: Thu, 24 Dec 2026 22:54:21 GMT
 Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
-Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=PjJoi5PTwAxX1vl1SJWffzT6LMVBPpFYzadUX7KA2m5UDQa2AqdQ8TkollJ%2FArEvg43hrisUNJlUsN9LeqeY1X389JuxyzH0fW70oI27WX7EQQ4IzNGxEmuuy4zEFh42v%2F456YV2pf9EL8GCM2fyXycISg%3D%3D"}]}
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://b.nel.cloudflare.com/report?s=v2%3A%2B9l45JtjE2KDktCTdWOi27vjPCzlAtCMzyV1gLtBWKQqGP6MQz0GqllHdUXCZu%2FtRWWZL%2BEmnl%2B47ogpLmLiXxEpRpAIwnYCXg1Jh0vzutzZv17BRKKlgM%2B30k7%2BSzJg5yKZjBYPbtAC8662jI3TjhwjmA%3D%3D"}]}
 Server: cloudflare
-Server-Timing: cfEdge;dur=4,cfOrigin;dur=0,cfWorker;dur=193
+Server-Timing: cfEdge;dur=4,cfOrigin;dur=0,cfWorker;dur=723
 Speculation-Rules: "/cdn-cgi/speculation"
 Strict-Transport-Security: max-age=15552000; preload
 X-Content-Type-Options: nosniff
-X-Etags-1: 9747564a07540c691a7eae058552bb02
-X-Etags-2: 9747564a07540c691a7eae058552bb02
+X-Etags-1: 354b6143b588b8358a8420522bd284a1
+X-Etags-2: 354b6143b588b8358a8420522bd284a1
 
-{"error":"Upstream returned 429","url":"https://www.lagniappemobile.com/news/fairhope-spanish-fort-eye-september-referendum-on-school-tax-updated/article_62e27e28-0a22-5ef2-bedd-42f93d7d4fd1.html","title":"Preview unavailable","description":"Could not fetch preview data"}
+{"title":"Fairhope, Spanish Fort eye September referendum on school tax (updated)","description":"Agreeing to a few minor revisions last week, the Spanish Fort Town Council became the second Eastern Shore municipality within a month to send a resol...","url":"https://www.lagniappemobile.com/news/fairhope-spanish-fort-eye-september-referendum-on-school-tax-updated/article_62e27e28-0a22-5ef2-bedd-42f93d7d4fd1.html","image":"https://bloximages.chicago2.vip.townnews.com/lagniappemobile.com/content/tncms/assets/v3/editorial/e/7e/e7ea2df9-499a-58d5-8048-f28b0e51b728/631a196cd16a4.image.jpg?crop=1100%2C578%2C0%2C422","charset":"utf-8","originalUrl":"https://www.lagniappemobile.com/news/fairhope-spanish-fort-eye-september-referendum-on-school-tax-updated/article_62e27e28-0a22-5ef2-bedd-42f93d7d4fd1.html","wasRedirected":false}
